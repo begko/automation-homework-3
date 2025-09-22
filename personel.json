@@ -1,0 +1,10 @@
+{
+  "id": 3,
+  "first_name": "Murat",
+  "last_name": "Demirtaş",
+  "email": "murat.demirtas@example.com",
+  "is_manager": true,
+  "birth_date": "1985-03-15",
+  "salary": 95000.75,
+  "department": "Pazarlama"
+}

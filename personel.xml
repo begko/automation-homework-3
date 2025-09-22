@@ -1,0 +1,10 @@
+<personnel>
+  <id>1</id>
+  <first_name>Ahmet</first_name>
+  <last_name>Bircan</last_name>
+  <email>ahmet.bircan@example.com</email>
+  <is_manager>true</is_manager>
+  <birth_date>1980-05-10</birth_date>
+  <salary>85000.50</salary>
+  <department>Yazilim</department>
+</personnel>
